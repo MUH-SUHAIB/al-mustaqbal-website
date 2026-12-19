@@ -109,7 +109,8 @@
     "title": "Results Within 24 Hours",
     "description": "We understand visa and employment timelines matter — that's why we process every examination quickly and communicate results directly to you.",
     "highlight": "Results within 24 hours",
-    "highlightSubtext": "Delivered straight to your phone — no need to call or visit again.",
+    "highlightSubtext": "You’ll receive an SMS on your registered mobile number when your results are ready.",
+    "printingNotice": "Note: Printing medical examination application documents is available only at the center. Online printing is not available.",
     "steps": {
       "step1": {
         "title": "Complete Your Examination",
@@ -146,7 +147,7 @@
       },
       {
         "question": "When will I receive my medical results?",
-        "answer": "The medical certificate results will be sent by SMS to the provided mobile number within 24 hours."
+        "answer": "You’ll receive an SMS about your medical examination results on your registered mobile number within 24 hours. Printing medical examination application documents requires a visit to the center. Online printing is not available."
       },
       {
         "question": "What are the center's working hours?",

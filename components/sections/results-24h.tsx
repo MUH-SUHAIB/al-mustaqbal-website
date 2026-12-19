@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Clock, ClipboardCheck, Send, MessageSquareText } from "lucide-react";
+import { Clock, ClipboardCheck, Send, MessageSquareText, Info } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { Section } from "./section-shell";
@@ -127,6 +127,11 @@ export function Results24h({
                 </motion.div>
               );
             })}
+          </div>
+
+          <div className="mt-4 flex w-full max-w-5xl items-start gap-3 rounded-xl border border-primary/15 bg-primary/5 px-4 py-3 text-start text-sm leading-relaxed text-foreground">
+            <Info aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+            <p>{t("printingNotice")}</p>
           </div>
         </Container>
       </Section>

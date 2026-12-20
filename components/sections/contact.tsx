@@ -39,10 +39,10 @@ export function Contact({
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
     let timer: ReturnType<typeof setTimeout>;
     const checkIsOpen = () => {
       setIsOpen(isClinicOpen());
+      setMounted(true);
       timer = setTimeout(checkIsOpen, 60000 - (Date.now() % 60000));
     };
     const refreshWhenVisible = () => {
@@ -52,7 +52,7 @@ export function Contact({
       }
     };
 
-    checkIsOpen();
+    timer = setTimeout(checkIsOpen, 0);
     document.addEventListener("visibilitychange", refreshWhenVisible);
     return () => {
       clearTimeout(timer);
